@@ -1533,4 +1533,4 @@ npm test           # must pass before a pull request
 
 ## License
 
-[MIT](./LICENSE) © Harendra Singh Negi
+[MIT](./LICENSE) © Jonathan
