@@ -1530,7 +1530,3 @@ npm install        # installs and builds
 npm run dev        # live demo at http://localhost:5173
 npm test           # must pass before a pull request
 ```
-
-## License
-
-[MIT](./LICENSE) © Jonathan
